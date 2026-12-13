@@ -1,8 +1,8 @@
 {
   "verzija": 1,
-  "datum": "2026-12-12",
-  "azurirano": "2026-12-12T05:27:31Z",
-  "sha256": "3ae75c062a4e16ca8e8c3b6749d20bf8a8e7fab2f8a0a75297fd053e930f884f",
+  "datum": "2026-12-13",
+  "azurirano": "2026-12-13T05:30:36Z",
+  "sha256": "86a3e6a1872ccdb6d12914e9a62ce64ff2c69b34b0eb3281fffc6c3c3b125863",
   "datoteka": "nabavke.json.gz",
   "brojPostupaka": 1863,
   "brojNarucilaca": 60
